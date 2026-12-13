@@ -1,14 +1,46 @@
 # Hi, I'm Ayush Pardeshi 👋
 
-**Entry-Level Engineer | DevOps, Cloud & Infrastructure**
+**Entry-Level Data Analyst | Python, SQL & Power BI**
 
-I'm a B.Tech Electrical Engineering graduate (2022–2026) building practical experience in **Linux, AWS, CI/CD, Docker, infrastructure automation and application deployment**.
+I'm a B.Tech Electrical Engineering graduate (2022–2026) building practical skills in **data analysis, business intelligence, SQL, Python and data visualization**. I enjoy working with real-world datasets, finding patterns in business data, and presenting findings that support better decisions.
 
-During my six-month internship as an **Infra and DevOps Engineer Intern at Avinya Technologies**, I worked with Ubuntu servers, GitLab CI/CD, React and Python application deployments, Nginx, AWS security controls and PostgreSQL across Dev, UAT and Production environments.
+My portfolio combines hands-on analytics projects with technical experience in Linux, cloud infrastructure and CI/CD.
 
-I also built **NOVAORA**, an independent e-commerce DevOps project focused on automating the software delivery lifecycle—from infrastructure and container builds to security checks, deployment, monitoring and rollback.
+---
 
-I use this GitHub profile to share hands-on projects, implementation details and technical work.
+## 📊 Featured Project
+
+### [Olist E-Commerce Analytics](https://github.com/Ayush-pardeshi/olist-ecommerce-analytics)
+
+**Python · MySQL · Power BI · Pandas · Scikit-learn · Ollama**
+
+An end-to-end analytics project using the Olist Brazilian E-Commerce Public Dataset to investigate sales performance, customer behavior, delivery operations, product categories and customer reviews.
+
+- Cleaned and prepared raw e-commerce datasets using Python, Pandas and NumPy.
+- Used MySQL to analyze revenue, orders, delivery performance, customer activity, products and reviews.
+- Performed RFM analysis to group customers based on recency, frequency and monetary value.
+- Applied K-Means clustering to identify customer behavior and spending segments.
+- Built an interactive Power BI dashboard with business KPIs, sales trends, delivery analysis and customer segmentation.
+- Developed a local command-line analytics assistant that uses Python-generated metrics for recognized questions and Ollama with Qwen for general business explanations.
+
+**Selected findings:** 99,441 orders analyzed, R$16.01M in payment revenue, and 93,358 unique delivered customers.
+
+[View the project and dashboard screenshots](https://github.com/Ayush-pardeshi/olist-ecommerce-analytics)
+
+![Olist dashboard overview](https://raw.githubusercontent.com/Ayush-pardeshi/olist-ecommerce-analytics/main/screenshots/dashboard_overview.png)
+
+---
+
+## 🧰 Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Programming & Querying | Python, SQL |
+| Data Analysis | Pandas, NumPy, Excel, Data Cleaning, Exploratory Data Analysis (EDA) |
+| Databases | MySQL |
+| BI & Visualization | Power BI, Power Query, DAX, Matplotlib, Seaborn |
+| Statistics & Machine Learning | Statistical Analysis, Scikit-learn, K-Means Clustering, Model Evaluation |
+| Additional Technical Skills | Git, GitHub, Linux, AWS, Docker, CI/CD |
 
 ---
 
@@ -22,50 +54,20 @@ I use this GitHub profile to share hands-on projects, implementation details and
 - Supported Dev, UAT and Production deployment workflows.
 - Worked with pipeline stages covering builds, SonarQube quality gates, Trivy scans, deployment, smoke testing and rollback.
 - Configured Nginx, virtual hosts and SSL/TLS for application hosting.
-- Supported website migrations to Ubuntu-based VPS infrastructure.
 - Worked with PostgreSQL database creation, queries, backups and restores.
-- Gained hands-on exposure to AWS EC2, Security Groups, firewall configuration and NetBird VPN.
-- Troubleshot deployment failures and environment-specific application issues.
-
-## 🚀 Featured Project
-
-### [NOVAORA — E-Commerce DevOps Platform](https://github.com/Ayush-pardeshi/ecommerce-devops-platform)
-
-**React · FastAPI · PostgreSQL · AWS · Docker · Terraform · GitHub Actions**
-
-An independent portfolio project built to practise an end-to-end DevOps workflow around a containerized e-commerce application.
-
-- Provisioned AWS infrastructure using Terraform, including VPC and EC2 resources.
-- Containerized the frontend, backend and database workflow with Docker and Docker Compose.
-- Automated CI/CD using GitHub Actions and published images to Amazon ECR.
-- Integrated SonarQube Cloud, Trivy and OWASP ZAP into the delivery workflow.
-- Used GitHub Actions OIDC and IAM for AWS authentication.
-- Implemented staging validation, manual production approval, health checks and automatic rollback.
-- Configured CloudWatch monitoring/logging and tested PostgreSQL backup and restore procedures.
-
-**Note:** NOVAORA is a production-oriented portfolio implementation, not a claim of an enterprise-scale live service.
+- Gained hands-on exposure to AWS EC2, Security Groups and deployment troubleshooting.
 
 ---
 
-## 🧰 Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Cloud | AWS, EC2, VPC, IAM, ECR, S3, CloudWatch |
-| CI/CD & Version Control | Git, GitHub, GitLab, GitHub Actions, GitLab CI/CD |
-| Containers & IaC | Docker, Docker Compose, Terraform |
-| Linux & Networking | Ubuntu, Linux, Nginx, SSH, DNS, HTTP/HTTPS, TCP/IP |
-| Security | SonarQube, Trivy, OWASP ZAP, IAM, SSL/TLS |
-| Monitoring & Database | CloudWatch, PostgreSQL |
-| Scripting & Configuration | Bash, Python, YAML |
-
 ## 📚 Currently Improving
 
-- Linux administration and Bash scripting
-- Docker, container networking and deployment practices
-- AWS infrastructure and security fundamentals
-- Terraform and Infrastructure as Code
-- CI/CD, monitoring and troubleshooting
+- SQL queries, joins, aggregations and business analysis
+- Python-based data cleaning and exploratory analysis
+- Power BI data modeling, DAX and dashboard design
+- Statistics and machine learning fundamentals
+- Communicating analytical findings in business terms
+
+---
 
 ## 🎓 Education
 
@@ -75,6 +77,8 @@ P.E.S. College of Engineering · 2022–2026
 **NPTEL — Introduction to Industry 4.0 and IIoT**  
 85% · Silver Elite
 
+---
+
 ## 📫 Connect
 
 - **LinkedIn:** [Ayush Pardeshi](https://www.linkedin.com/in/ayush-pardeshi-058791416/)
@@ -83,4 +87,4 @@ P.E.S. College of Engineering · 2022–2026
 
 ---
 
-*Building, deploying, troubleshooting and learning through hands-on work.*
+*Turning raw data into clear analysis and practical business insights.*
